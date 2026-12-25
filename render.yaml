@@ -1,0 +1,12 @@
+# Production SEADOST website. Static site only.
+# Talks to https://marsea-crew-api.onrender.com
+services:
+  - type: web
+    name: seadost-web
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
